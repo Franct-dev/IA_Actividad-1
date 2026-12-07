@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Arrive : MonoBehaviour, ISteeringBehavior
 {
-    [SerializeField] private Transform target;
+    public Transform Target;
     [SerializeField] private float weight = 1f;
     [SerializeField] private float slowingRadius = 4f;
     [SerializeField] private float stoppingRadius = 0.2f;
@@ -11,12 +11,12 @@ public class Arrive : MonoBehaviour, ISteeringBehavior
 
     public Vector3 GetDesiredVelocity(SteeringController agent)
     {
-        if (target == null)
+        if (Target == null)
         {
             return Vector3.zero;
         }
             
-        Vector3 direction = target.position - agent.Position;
+        Vector3 direction = Target.position - agent.Position;
         direction.y = 0;
 
         float distance = direction.magnitude;
@@ -38,13 +38,13 @@ public class Arrive : MonoBehaviour, ISteeringBehavior
 
     private void OnDrawGizmos()
     {
-        if (target == null)
+        if (Target == null)
         {
             return;
         }
             
         Gizmos.color = Color.forestGreen;
-        Gizmos.DrawWireSphere(target.position, slowingRadius);
-        Gizmos.DrawWireSphere(target.position, stoppingRadius);
+        Gizmos.DrawWireSphere(Target.position, slowingRadius);
+        Gizmos.DrawWireSphere(Target.position, stoppingRadius);
     }
 }

@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1845734832972506940}
   - component: {fileID: 7611676096843582795}
-  - component: {fileID: 5877333422519406416}
   m_Layer: 0
   m_Name: ExtractionPoint
   m_TagString: ExtractionPoint
@@ -61,18 +60,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &5877333422519406416
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3821774065405394526}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9411ee9f76db06545b4963184569d119, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ExtractionPoint
 --- !u!1 &6111316870763609497
 GameObject:
   m_ObjectHideFlags: 0
